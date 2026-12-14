@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>André Medeiros · LEAS 2026/2</title>
+<meta name="description" content="Entregas de André Medeiros em Laboratório de Engenharia de Artefatos de Software (UNIPAMPA, 2026/2).">
+<style>
+  :root{
+    --paper:#f5eddb; --paper-2:#efe4cc; --ink:#2a2733; --muted:#5d5866;
+    --blue:#457ac9; --green:#54a873; --orange:#f2944a; --purple:#8c6bc7; --teal:#38a3ad; --yellow:#f7c64d; --red:#db544d;
+    --card:#fffaf0; --shadow:4px 6px 0 rgba(0,0,0,.12);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:6px 6px}
+  a{color:var(--blue)}
+  header.top{position:sticky;top:0;z-index:5;background:rgba(245,237,219,.92);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,.08)}
+  header.top nav{max-width:1040px;margin:auto;display:flex;gap:18px;align-items:center;padding:10px 20px;flex-wrap:wrap}
+  header.top b{margin-right:auto;font-family:Montserrat,"DM Sans",sans-serif}
+  header.top a{text-decoration:none;color:var(--ink);font-size:15px}
+  header.top a:hover{color:var(--blue)}
+  main{max-width:1040px;margin:auto;padding:0 20px 60px}
+  .hero{padding:48px 0 18px;text-align:center}
+  .tag{display:inline-block;background:var(--ink);color:#fff;border-radius:8px;padding:4px 12px;font-size:14px;transform:rotate(-1.5deg);box-shadow:var(--shadow)}
+  h1{font-family:Montserrat,"DM Sans",sans-serif;font-size:clamp(30px,5vw,48px);line-height:1.15;margin:18px 0 8px}
+  h1 span{color:var(--blue)}
+  .hero p{color:var(--muted);max-width:720px;margin:8px auto}
+  .card{background:var(--card);border:1.5px solid rgba(42,39,51,.35);border-radius:14px;box-shadow:var(--shadow)}
+  .video{padding:12px;margin:26px auto 10px;transform:rotate(-.4deg)}
+  .video video{width:100%;display:block;border-radius:8px;background:#000}
+  .video small{display:block;color:var(--muted);margin-top:8px;text-align:center}
+  h2{font-family:Montserrat,"DM Sans",sans-serif;font-size:28px;margin:56px 0 14px}
+  .note{background:var(--yellow);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);transform:rotate(.4deg);margin:18px 0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .task{padding:18px 18px 16px;position:relative}
+  .task h3{margin:2px 0 6px;font-size:19px;line-height:1.3}
+  .task .n{font-family:Montserrat,sans-serif;font-weight:800;font-size:14px;color:#fff;background:var(--c,var(--blue));border-radius:6px;padding:2px 9px;display:inline-block}
+  .task p{margin:8px 0;font-size:15.5px}
+  .who{font-size:13px;border-radius:6px;padding:2px 8px;display:inline-block;margin-left:6px}
+  .who.duo{background:#fde9a8}
+  .who.solo{background:#d7e6f8}
+  .task ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+  .task a.btn{display:inline-block;margin-top:8px;font-size:14px;text-decoration:none;background:var(--ink);color:#fff;border-radius:8px;padding:5px 11px}
+  .lesson{text-align:center;padding:26px 20px;margin-top:56px}
+  .lesson p{font-family:Montserrat,sans-serif;font-size:clamp(20px,3vw,28px);margin:0;line-height:1.35}
+  .lesson p b{color:var(--blue)}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid rgba(0,0,0,.1)}
+  th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+  footer{max-width:1040px;margin:auto;padding:24px 20px 40px;color:var(--muted);font-size:14px;border-top:1px solid rgba(0,0,0,.1)}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><nav>
+  <b>André Medeiros · LEAS</b>
+  <a href="#video">Vídeo</a><a href="#atividades">Atividades</a><a href="#resumo">Resumo</a><a href="#equipe">Equipe</a>
+  <a href="https://github.com/AndreLGDM">GitHub</a>
+</nav></header>
+
+<main>
+<section class="hero">
+  <span class="tag">UNIPAMPA · 2026/2 · Prof. Diego Kreutz</span>
+  <h1>Laboratório de Engenharia de <span>Artefatos de Software</span></h1>
+  <p>Um semestre construindo, avaliando e revisando artefatos científicos, primeiro com a ajuda de IA e depois avaliando a própria IA como revisora.</p>
+</section>
+
+<section id="video" class="card video">
+  <video controls preload="metadata" poster="assets/capa.jpg">
+    <source src="assets/LEAS_Tarefa11_narrada.mp4" type="video/mp4">
+    Seu navegador não reproduz vídeo. <a href="assets/LEAS_Tarefa11_narrada.mp4">Baixe o vídeo</a>.
+  </video>
+  <small>Vídeo de 2 min 46 s, com legendas. Também disponível <a href="assets/LEAS_Tarefa11_musica.mp4">só com música</a>.</small>
+</section>
+
+<div class="note"><b>Trabalho em dupla.</b> As Tarefas 1, 2, 4, 5, 7, 8 e 9 foram feitas em colaboração com o colega <b>Erik Ricardi</b>, e por isso o envio no Classroom foi feito somente pela conta dele. As Tarefas 3, 6, 10 e 11 foram enviadas por mim.</div>
+
+<h2 id="atividades">Atividades</h2>
+<div class="grid">
+  <article class="card task" style="--c:var(--orange)">
+    <span class="n">T1 · T2</span><span class="who duo">em dupla com Erik</span>
+    <h3>Escolha e apresentação de artigos e processos de avaliação</h3>
+    <p>Escolhemos, na planilha da turma, os artigos e processos de avaliação de artefatos que íamos estudar, e preparamos as apresentações em PDF.</p>
+  </article>
+
+  <article class="card task" style="--c:var(--purple)">
+    <span class="n">T3</span><span class="who solo">individual</span>
+    <h3>Cerberus: auditoria de senhas criada com apoio de IA</h3>
+    <p>Serviço REST em Spring Boot que responde três perguntas sobre uma senha:</p>
+    <ul>
+      <li>quão forte ela é (score, entropia, avisos);</li>
+      <li>se já vazou, consultando o Have I Been Pwned por <i>k-anonymity</i>, em que só 5 caracteres do SHA-1 saem do servidor;</li>
+      <li>como guardá-la com BCrypt (salt e custo 12).</li>
+    </ul>
+    <p>A IA gerou e revisou. As decisões, os testes e as correções foram meus, registrados no <code>RELATO.txt</code>.</p>
+    <a class="btn" href="https://github.com/AndreLGDM/Cerberus">Repositório</a>
+  </article>
+
+  <article class="card task" style="--c:var(--blue)">
+    <span class="n">T4 · T5</span><span class="who duo">em dupla com Erik</span>
+    <h3>Apresentação das Tarefas 1 a 3 e ajustes combinados</h3>
+    <p>Apresentações de até 5 minutos por tarefa e, depois, a entrega dos ajustes e complementos combinados com o professor.</p>
+  </article>
+
+  <article class="card task" style="--c:var(--teal)">
+    <span class="n">T6</span><span class="who solo">individual</span>
+    <h3>Comparação de três processos de avaliação</h3>
+    <p>Fluxogramas e tabela comparativa de três processos da literatura de Design Science:</p>
+    <ul>
+      <li><b>DSRM</b> (Peffers et al., 2007): em que ponto do projeto avaliar;</li>
+      <li><b>Eval 1–4</b> (Sonnenberg e vom Brocke, 2012): o que avaliar em cada fase;</li>
+      <li><b>FEDS</b> (Venable et al., 2016): como desenhar a estratégia.</li>
+    </ul>
+  </article>
+
+  <article class="card task" style="--c:var(--green)">
+    <span class="n">T7</span><span class="who duo">em dupla com Erik</span>
+    <h3>Uma IA consegue avaliar um artefato como o comitê?</h3>
+    <p>Avaliamos o artefato <a href="https://github.com/mdo-br/matrix_pqc">matrix_pqc</a> (SBRC 2026, selos D, F, S e R) com LLMs de três provedores, em duas etapas: análise da documentação e execução.</p>
+    <p>Claude e Gemini executaram o artefato e chegaram aos selos oficiais F e R. O GPT negou os selos porque não conseguiu executar no próprio ambiente. Concordar com o gabarito não garante uma avaliação bem fundamentada: a evidência importa.</p>
+  </article>
+
+  <article class="card task" style="--c:var(--red)">
+    <span class="n">T8 · T9</span><span class="who duo">em dupla com Erik</span>
+    <h3>Robustez: versões e esforço de raciocínio</h3>
+    <p>Repetimos a Tarefa 7 trocando versões dos modelos e níveis de esforço. As decisões sobre F e R passaram a coincidir com o comitê em 18 de 18 casos, contra 8 de 12 na Tarefa 7. Os modelos mais novos citaram defeitos concretos, com arquivo e linha, mas mais esforço nem sempre trouxe mais certeza.</p>
+  </article>
+
+  <article class="card task" style="--c:var(--purple)">
+    <span class="n">CTA</span><span class="who solo">individual</span>
+    <h3>Simulação do comitê de artefatos (SBSeg 2027 LEAS)</h3>
+    <p><b>Como autor</b>, preparei o artefato do artigo <i>Supporting Upstream Vulnerability Triage in Fork-Based Development</i>: README no modelo do CTA, <code>verify_claims.py</code> conferindo cada número do artigo e <code>reproduce.sh</code>/<code>.ps1</code>. A execução por IA no CTA indicou os quatro selos.</p>
+    <p><b>Como revisor</b>, executei e dei parecer, com prova de execução, sobre três artefatos de colegas: DefendGraph, ML-KEM em smart cards e T-REX/ERC-3643.</p>
+    <a class="btn" href="https://github.com/AndreLGDM/PaperSBSeg2026">Artefato (fork)</a>
+  </article>
+
+  <article class="card task" style="--c:var(--grey,#9e9ea8)">
+    <span class="n">T10</span><span class="who solo">individual</span>
+    <h3>Entregas atrasadas e combinações</h3>
+    <p>Tarefa reservada para pendências e encaminhamentos combinados com o professor.</p>
+  </article>
+
+  <article class="card task" style="--c:var(--orange)">
+    <span class="n">T11</span><span class="who solo">individual</span>
+    <h3>Este site e o vídeo animado</h3>
+    <p>Vídeo em estilo de recorte de papel que conta o semestre como uma história, e esta página com o resumo das entregas.</p>
+  </article>
+</div>
+
+<h2 id="resumo">Resumo do semestre</h2>
+<div class="card" style="padding:6px 14px">
+<table>
+  <thead><tr><th>Tarefa</th><th>Tema</th><th>Autoria</th><th>Envio no Classroom</th></tr></thead>
+  <tbody>
+    <tr><td>1 e 2</td><td>Escolha de artigos e processos de avaliação</td><td>André e Erik</td><td>conta do Erik</td></tr>
+    <tr><td>3</td><td>Cerberus, artefato de cibersegurança com IA</td><td>André</td><td>André</td></tr>
+    <tr><td>4 e 5</td><td>Apresentações e ajustes combinados</td><td>André e Erik</td><td>conta do Erik</td></tr>
+    <tr><td>6</td><td>DSRM × Eval 1–4 × FEDS</td><td>André</td><td>André</td></tr>
+    <tr><td>7</td><td>LLMs avaliando o matrix_pqc</td><td>André e Erik</td><td>conta do Erik</td></tr>
+    <tr><td>8 e 9</td><td>Versões, esforço e avanços</td><td>André e Erik</td><td>conta do Erik</td></tr>
+    <tr><td>10</td><td>Entregas atrasadas e combinações</td><td>André</td><td>André</td></tr>
+    <tr><td>CTA</td><td>Simulação do comitê (autor e revisor)</td><td>André</td><td>plataforma CTA</td></tr>
+    <tr><td>11</td><td>Site e vídeo</td><td>André</td><td>André</td></tr>
+  </tbody>
+</table>
+</div>
+
+<section class="card lesson">
+  <p><b>IA gera e auxilia.</b> Quem decide, testa, valida e responde pelo resultado somos nós.</p>
+</section>
+
+<h2 id="equipe">Equipe</h2>
+<div class="grid">
+  <div class="card task" style="--c:var(--blue)"><span class="n">Aluno</span><h3>André Luiz Gomes de Medeiros</h3><p><a href="https://github.com/AndreLGDM">github.com/AndreLGDM</a></p></div>
+  <div class="card task" style="--c:var(--green)"><span class="n">Dupla</span><h3>Erik Ricardi</h3><p>Coautor das Tarefas 1, 2, 4, 5, 7, 8 e 9.</p></div>
+  <div class="card task" style="--c:var(--purple)"><span class="n">Professor</span><h3>Diego Kreutz</h3><p>Laboratório de Engenharia de Artefatos de Software, UNIPAMPA.</p></div>
+</div>
+</main>
+
+<footer>
+  Vídeo e página produzidos com apoio de IA (Claude), com roteiro baseado nas entregas do semestre. Narração em voz sintética (Piper, voz pt-BR edresson).
+</footer>
+</body>
+</html>
